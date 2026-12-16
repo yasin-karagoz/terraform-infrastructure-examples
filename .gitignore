@@ -17,3 +17,6 @@ override.tf.json
 # Sensitive var files (commit *.tfvars.example instead)
 *.tfvars
 !*.tfvars.example
+
+# macOS
+.DS_Store
